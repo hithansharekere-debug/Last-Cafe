@@ -31,7 +31,7 @@ https://www.reddit.com/r/the_last_cafe/s/dfz0Za1XSU
 
 ---
 
-## Inspiration
+## Inspirations
 
 Modern social media rewards speed.
 
